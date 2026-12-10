@@ -4,3 +4,4 @@
 🌱 Passionate about coding and open-source.  
 ⚡ Fun fact: I love building small projects in VS Code!
 
+Author - Harmanpreet Kaur
